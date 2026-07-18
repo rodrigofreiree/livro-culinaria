@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 869 792" role="img" aria-label="Logotipo Rodrigo Freire">
+  <title>Rodrigo Freire — marca</title>
+  <!--
+    Recriação vetorial da marca-blob do autor (fundo índigo, recorte orgânico branco).
+    Substitua por logo-rf-original.png / .svg fornecido pelo autor quando disponível.
+    Cor da marca: Índigo #2400C8.
+  -->
+  <path fill="#2400C8" d="M434 6C214 6 20 150 6 372c-14 214 150 414 400 414s440-176 456-390C878 176 700 6 434 6Z"/>
+  <path fill="#FFFFFF" d="M300 150c-120 8-190 96-190 236 0 150 92 246 214 246 70 0 118-40 150-104 20-40 40-70 74-70 40 0 64 34 110 34 60 0 104-46 104-118 0-64-44-108-108-108-40 0-66 20-92 20-30 0-42-26-42-70 0-64-58-100-140-96Z"/>
+  <ellipse fill="#2400C8" cx="325" cy="330" rx="26" ry="20"/>
+  <circle fill="#FFFFFF" cx="720" cy="470" r="34"/>
+</svg>
